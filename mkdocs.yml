@@ -50,6 +50,11 @@ nav:
   - Средний: 10-misc/medium.md
   - Сложный: 10-misc/hard.md
 - Приложения: 11-appendix.md
+- Тур защиты:
+  - Легкий: defence/easy.md
+  - Средний: defence/medium.md
+  - Сложный: defence/hard.md
+  - Лабораторная: defence/lab/README.md
 plugins:
 - search
 site_name: Подготовка к ВсОШ CTF
